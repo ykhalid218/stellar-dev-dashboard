@@ -10,6 +10,8 @@ Example:
 """
 import sys
 from stellar_sdk import (
+import utils.transport
+import utils.session
     Server,
     TransactionBuilder,
     Network,
